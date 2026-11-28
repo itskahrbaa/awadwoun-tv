@@ -1,0 +1,27 @@
+# بيئة Python والبايت كود
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# مخرجات البناء والتوزيع
+build/
+dist/
+*.deb
+*.tar.gz
+# مخرجات حزمة .deb تُولَّد من build_deb.sh
+/packaging/deb/awadoun-tv-viewer/usr/share/awadoun-tv-viewer/
+/packaging/deb/awadoun-tv-viewer/usr/share/doc/
+/packaging/deb/awadoun-tv-viewer/usr/share/icons/
+
+# تطبيق الموبايل يُطوّر في جلسة منفصلة؛ يُستبعد من مستودع لينكس.
+/android/
+
+# أدوات التطوير
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.log
+.DS_Store

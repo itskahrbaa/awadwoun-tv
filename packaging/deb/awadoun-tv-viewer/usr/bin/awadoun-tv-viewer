@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="/usr/share/awadoun-tv-viewer"
+VENV_PYTHON="/var/lib/awadoun-tv-viewer/venv/bin/python"
+
+if [ ! -x "$VENV_PYTHON" ]; then
+  echo "بيئة التطبيق غير مكتملة. أعد تثبيت: sudo dpkg -i awadoun-tv-viewer_1.0.0_all.deb" >&2
+  exit 1
+fi
+
+cd "$APP_DIR"
+exec "$VENV_PYTHON" main.py "$@"

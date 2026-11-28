@@ -1,0 +1,13 @@
+Package: awadoun-tv-viewer
+Version: 1.0.0
+Section: video
+Priority: optional
+Architecture: all
+Depends: python3, python3-venv, python3-pip, ffmpeg, v4l-utils, alsa-utils
+Recommends: xdg-utils
+Maintainer: Awadoun TV Viewer contributors <awadoun-tv-viewer@localhost>
+Homepage: https://github.com/awadoun/awadoun-tv-viewer
+Description: Arabic HDMI capture viewer for Linux
+ Awadoun TV Viewer shows live video and audio from HDMI-to-USB capture
+ cards inside a PySide6/Qt window. It discovers V4L2 and ALSA devices at
+ runtime, keeps MJPEG as-is with FFmpeg, and plays audio through Qt.

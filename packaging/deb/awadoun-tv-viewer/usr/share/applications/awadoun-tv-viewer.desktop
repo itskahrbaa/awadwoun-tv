@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0.0
+Name=Awadoun TV Viewer
+Name[ar]=عوادون تي في
+GenericName=HDMI Capture Player
+GenericName[ar]=مشغّل التقاط HDMI
+Comment=Watch HDMI capture video and audio with low latency
+Comment[ar]=مشاهدة فيديو وصوت كرت التقاط HDMI بأقل تأخير
+Exec=awadoun-tv-viewer
+Icon=awadoun-tv-viewer
+Terminal=false
+Categories=AudioVideo;Video;Player;
+StartupWMClass=Awadoun TV Viewer
